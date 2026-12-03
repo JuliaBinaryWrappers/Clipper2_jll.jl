@@ -2,19 +2,19 @@
 export libClipper2, libClipper2Z
 
 JLLWrappers.@generate_wrapper_header("Clipper2")
-JLLWrappers.@declare_library_product(libClipper2, "@rpath/libClipper2.2.dylib")
-JLLWrappers.@declare_library_product(libClipper2Z, "@rpath/libClipper2Z.2.dylib")
+JLLWrappers.@declare_library_product(libClipper2, "@rpath/libClipper2.3.dylib")
+JLLWrappers.@declare_library_product(libClipper2Z, "@rpath/libClipper2Z.3.dylib")
 function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
         libClipper2,
-        "lib/libClipper2.2.0.1.dylib",
+        "lib/libClipper2.3.0.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
         libClipper2Z,
-        "lib/libClipper2Z.2.0.1.dylib",
+        "lib/libClipper2Z.3.0.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

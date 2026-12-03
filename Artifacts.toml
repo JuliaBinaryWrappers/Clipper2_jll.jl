@@ -1,174 +1,174 @@
 [[Clipper2]]
 arch = "aarch64"
-git-tree-sha1 = "a0f1d79fb1112e5f469e4743f0e6266a3901c342"
+git-tree-sha1 = "af7d8453038cb0a0281b94ba31031b477cc47b4c"
 os = "macos"
 
     [[Clipper2.download]]
-    sha256 = "0381cc76b552ad327c9f4d23ce890eb1e68386fcf88f686d8346b6460ab428ec"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "2cc0a9772da988973a5a1c281b30282c8837ac5b7a3cc27aef85cb11c3c96931"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.aarch64-apple-darwin.tar.gz"
 [[Clipper2]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "63e2b2595a97f8d6068d459de5e2aa637f268fec"
+git-tree-sha1 = "ae1cf184c50d981f9b39db230a8a360d3b9e76f7"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "5145c9579de90ed1a8f520e261c86712d5d81b561a3d056a28eb54808e80610f"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "561911a593ede42c05307ae2dc2863a1ae7a1fe70d9a374f35a9fd68db885df1"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[Clipper2]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ef9f405d768e6ef01c626ce509c678ab8839bea6"
+git-tree-sha1 = "7285374bf604e735d0b42c1d853f93efec1d1afd"
 libc = "musl"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "32c4dcb02d6ea542326ee0bad1c08ec1af6d791c1dc28f122fd59bfa7b5796d0"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "d453c068aff8c35c148336653994b2aa7f5e5f0af8c16a51adaafcfa8cd88603"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.aarch64-linux-musl-cxx11.tar.gz"
 [[Clipper2]]
 arch = "aarch64"
-git-tree-sha1 = "5f096811f6d3fb12c979113ba2f5cfe7e705a11a"
+git-tree-sha1 = "645016adeb7630a024e796eac18d4e0557d798ec"
 os = "freebsd"
 
     [[Clipper2.download]]
-    sha256 = "d579fb62db8d08093d8087f739cdf06e4af7c468dc2d73c104ae9b9a7ffdb2c6"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "0897453559f3fd943c0fbc9f7f2d5a831a850330e9d0cfe4e72e0e7a01ca6b8b"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.aarch64-unknown-freebsd.tar.gz"
 [[Clipper2]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8fd1edc148bc33c3a3115e99968508192014dc8e"
+git-tree-sha1 = "37fbe8324f562f596a01c7c110591afba3260988"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "feecb50d4c4396956234e96562e1257c78dae91da156f66d158f07dbecf77ff0"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "ee150f5bf041a34b6a4d85d31b1dd95a458ecb381ae27be96309640337a1544f"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Clipper2]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bd4cc593fae25adf99f7fccdf1f4c5e1db275cb8"
+git-tree-sha1 = "e59f74a80c5b1e183e0bcee2bc066254ed47034c"
 libc = "musl"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "733f90e3690311de121effe6d983682ea422119abf9d280b128c2d54babc025d"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "9b701bfd090eb70fdcb4470b24cee8fefcf6a9a9282fcfce229b661e2519722d"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Clipper2]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "10f82f578b094f4c0f8a9a3011ad7bd1e1f0169e"
+git-tree-sha1 = "a7b2542ba984705cf63df383cb06fe623ad62b6d"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "a8b1e70f72f309d264f7878f0cc3002cc110b4c064fab4f8fb1a9963e399ae6e"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "77d821271aee3acc68395fc5b11a7fde5798cb31eb62a8a26de0c783e50c1015"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Clipper2]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8186fc46d9676fe5c9c0a24369cda4194f7f6e5c"
+git-tree-sha1 = "28351e6e0459b29c10471ca2ad54085c77301e1a"
 libc = "musl"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "8a6d443bdad703fa8db6d65b4eeb3af400f851ad4b617432d6011277e51b5f76"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "86a0006f686e72a2948feaafeda9231b20a482b43110aebc90391fa275d0652a"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Clipper2]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "90c6becd4c7e54244774899757ddfddf6a32a940"
+git-tree-sha1 = "9a7a804f828a20fda13fab01f194b36b8a4ec1bf"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "e47b44b2fca2fbe90c88db920f5ff7d139593b58a19281b93b82306f8581d627"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "4b0796a3671dc9e06373dc42f6d29c90d84f76d5fcac968156a5dbf494070bde"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.i686-linux-gnu-cxx11.tar.gz"
 [[Clipper2]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "89569320168c1fa8b05497a227d85ffd50635c68"
+git-tree-sha1 = "3dc3c9ec6a01e0d252d7e371d80cd7221821857e"
 libc = "musl"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "6a839996b51a1e4677120e924bbbb120cc871dacc17ec274ba9570c607fb6f8f"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "bcedb982e493316bb9b71d8f5a5743b3156e410d81c7dbf336d9d223e32ee754"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.i686-linux-musl-cxx11.tar.gz"
 [[Clipper2]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7314d67a1660d5566a922a29a7a939c4ff9fbaf6"
+git-tree-sha1 = "217182c678eda5cb502a736c13e83820184b36b3"
 os = "windows"
 
     [[Clipper2.download]]
-    sha256 = "b2f7edc31cc69e820e75e1d38b7f1fdc0059cfb5e239f50b6247f3af8b50f06e"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "3b98559e4642ad0a947910873b9148f0552773a5d4f6676cee2683c18bad8a90"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.i686-w64-mingw32-cxx11.tar.gz"
 [[Clipper2]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "12ece1ec98fe27ea76745ddaa944ec460ead3c33"
+git-tree-sha1 = "8db2b34e08d4c329a7bd4e6e97bbb4f1ae8d60d4"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "943ff4f59b36d649114f790ce79e069d602783e8297d240d7f84c9b915909dec"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "880d346988f797da6a2205ab40629d51790c0cd92e07bd036b06ad3c760acd39"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[Clipper2]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "adc0c57e95232854e5d741d819a60a12b65d1b13"
+git-tree-sha1 = "52a8733eaba235c48c72bf3bd224e1e301ab866f"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "93402ce4d7aa843bfd83fa544612f3f5bedbcd5f2d9f123bbb5c4103f28cb60b"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "4ce932d90f9d58562e8da4456b33dd688be59cb57707de2ec17b88b7d41a38fb"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[Clipper2]]
 arch = "x86_64"
-git-tree-sha1 = "fdc4fd266f32d4f48d39a84a0a25833e6d2d050e"
+git-tree-sha1 = "90130316fdc39bf539e347346300a970c76026e6"
 os = "macos"
 
     [[Clipper2.download]]
-    sha256 = "867b7cec931ff3bf27646ffa4ad3ff154944aa63df91e61825f8873c84f472cd"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "63b6f647743ec4622b1052ce1352eb008a90dff2b4a983ba22c1b102d5d99c94"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.x86_64-apple-darwin.tar.gz"
 [[Clipper2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9810742585c2fe2f0a88e38056699f669a4b2677"
+git-tree-sha1 = "a627be18ec986ea6bd7f0c3e87c7fd3dad258a6d"
 libc = "glibc"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "b56e2393e6f0b9a823746b57f4f76c2846874603c122d3f08ee6bae393b8b921"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "03767067d787b988555f7f6f4269ead7bc95e1e58c6d7b261ccfba9648224fd9"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[Clipper2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "459000f69935c4870f0b89138493ca95b1ce05f1"
+git-tree-sha1 = "b43ae04a7846ca5be435dc4334e82a6387851526"
 libc = "musl"
 os = "linux"
 
     [[Clipper2.download]]
-    sha256 = "d6d556a306dda952640ccc60b8ba45b2bb11133cbf78000fa432adcc82d72ed5"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "7c9815a1f5e0460b14e68cb0be3a17fcb475a9363ddfdc6be497a9c402693c70"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.x86_64-linux-musl-cxx11.tar.gz"
 [[Clipper2]]
 arch = "x86_64"
-git-tree-sha1 = "b65f26980d175571142b7fa0d338ea39e698bc56"
+git-tree-sha1 = "d701c4f7f60ccc4ab6c09f4e85b1e557e07d6cf9"
 os = "freebsd"
 
     [[Clipper2.download]]
-    sha256 = "6f5cd5af73358e033de64384b778d4fc60aabc34a8bc1f790ab79f27b740cb5f"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "4dbf4930bba3f63225f5b6f0bf41c3f6b16794a4f8121c91445df4ca77f7a04a"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.x86_64-unknown-freebsd.tar.gz"
 [[Clipper2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "cb66c05341ccdb14f8076b5c478534a4c24ba5d9"
+git-tree-sha1 = "a5d00f6e2e9525e3a035227f68faa438ddf727b2"
 os = "windows"
 
     [[Clipper2.download]]
-    sha256 = "11c5039e74d0501fe2dd06a86251e5d65621ae054d4a6a2c542558617919a1cb"
-    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v2.0.1+0/Clipper2.v2.0.1.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "54ca338a625bcfde856005edceaa2f1cd712d11f19d71882e5068fd1b4459178"
+    url = "https://github.com/JuliaBinaryWrappers/Clipper2_jll.jl/releases/download/Clipper2-v3.0.0+0/Clipper2.v3.0.0.x86_64-w64-mingw32-cxx11.tar.gz"

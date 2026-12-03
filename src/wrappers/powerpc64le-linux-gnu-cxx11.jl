@@ -2,8 +2,8 @@
 export libClipper2, libClipper2Z
 
 JLLWrappers.@generate_wrapper_header("Clipper2")
-JLLWrappers.@declare_library_product(libClipper2, "libClipper2.so.2")
-JLLWrappers.@declare_library_product(libClipper2Z, "libClipper2Z.so.2")
+JLLWrappers.@declare_library_product(libClipper2, "libClipper2.so.3")
+JLLWrappers.@declare_library_product(libClipper2Z, "libClipper2Z.so.3")
 function __init__()
     JLLWrappers.@generate_init_header()
     JLLWrappers.@init_library_product(
